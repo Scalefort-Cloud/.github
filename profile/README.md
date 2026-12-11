@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/scalefort-banner.png" alt="Scalefort logo: the SF monogram in gold and teal, with the tagline Engineering for scale." width="100%">
+
 # SCALEFORT
 
 ### Engineering for scale.
